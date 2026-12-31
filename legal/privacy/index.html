@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Privacy Policy — Cryon Client</title>
+<link rel="icon" href="../assets/cryon-logo.png">
+<link rel="stylesheet" href="../legal.css" integrity="sha384-sJ4zAb40C2bHN840I7lJyzffLsSIyR/m3HnT1wcPnQqNsQPMpLHWu++/HLsCOHIJ">
+</head>
+<body id="top">
+<header><div class="bar wrap"><a class="brand" href="../../index.html"><img width="36" height="36" src="../assets/cryon-logo.png" alt="">CRYON CLIENT</a><nav aria-label="Main"><a href="../../index.html">Home</a><a href="../privacy/index.html" aria-current="page">Privacy Policy</a><a href="../terms/index.html">Terms of Service</a></nav></div></header>
+<main class="wrap">
+<article>
+<div class="crumbs"><a href="../../index.html">Cryon Client</a><span>/</span> Legal </div>
+<h1 id="cryon-client-privacy-policy">CRYON CLIENT Privacy Policy</h1>
+<p class="meta"><strong>Effective date</strong> — 1 January 2027<br>
+<strong>Operator</strong> — Anirbanyt007<br>
+<strong>Privacy and grievance contact</strong> — Coming soon</p>
+<p>This policy covers the CRYON CLIENT Windows launcher, online installer and peer-to-peer chat. It describes version 0.11.37. See also the <a href="../terms/index.html">Terms of Service</a>.</p>
+<p><strong>CRYON CLIENT is an independent launcher. It is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.</strong></p>
+<h2 id="1-what-stays-on-your-pc">1. What stays on your PC</h2>
+<table>
+<thead>
+<tr class="header">
+<th scope="col">Information</th>
+<th scope="col">Why the client uses it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Offline player names, local account identifiers, selected account and imported skins</td>
+<td>Display your character and remember which account to use.</td>
+</tr>
+<tr class="even">
+<td>Profiles, game versions, loaders, mods, Java settings, file paths and preferences</td>
+<td>Launch the selected game configuration and restore your settings.</td>
+</tr>
+<tr class="odd">
+<td>Saved server addresses, server settings, worlds and backups</td>
+<td>Manage local game instances and servers you choose to host.</td>
+</tr>
+<tr class="even">
+<td>Startup, launch, crash and server logs</td>
+<td>Diagnose problems. Logs can contain local paths, player names, server addresses and game or mod output.</td>
+</tr>
+<tr class="odd">
+<td>Chat identity keys, friend and block lists, messages and delivery status</td>
+<td>Recognise chat peers, show history and retry pending messages.</td>
+</tr>
+</tbody>
+</table>
+<p>The Windows Tauri build described here does not support Microsoft sign-in. Offline profiles use local names. Do not enter a Microsoft password into a chat, issue report or offline profile field.</p>
+<h2 id="2-when-the-client-goes-online">2. When the client goes online</h2>
+<p>Even with an offline profile, the launcher can make network requests. Services you contact can receive your IP address, the time of the request and the resource requested. The information below depends on which features you use.</p>
+<table>
+<thead>
+<tr class="header">
+<th scope="col">Activity</th>
+<th scope="col">Who receives information and why</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Installation and updates</td>
+<td>GitHub and its download infrastructure deliver installers, version information and release files. Updater-enabled builds check at startup and about once an hour while open. The requested file can identify the platform and release version.</td>
+</tr>
+<tr class="even">
+<td>Game setup and artwork</td>
+<td>Minecraft and Mojang services, Java providers and the selected loader’s repositories receive requests for version lists, images, libraries and files needed for launch.</td>
+</tr>
+<tr class="odd">
+<td>Browsing or installing mods</td>
+<td>Modrinth and content hosts can receive your search text, game version, loader, filters and requested project or file identifiers.</td>
+</tr>
+<tr class="even">
+<td>Partner listings and server status</td>
+<td>GitHub or the configured feed host supplies listings and artwork. The launcher can contact listed servers for status before you join. These checks can expose your IP address to server operators.</td>
+</tr>
+<tr class="odd">
+<td>Multiplayer and hosting</td>
+<td>A server you join can receive your connection address, player name, game identifiers and gameplay communications. If you enable a tunnel such as Playit, its provider handles connection information and traffic needed to reach your server.</td>
+</tr>
+</tbody>
+</table>
+<p>Providers may handle information in other countries and retain their own records. Their policies apply to their services. You can review the privacy notices for <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>, <a href="https://privacy.microsoft.com/privacystatement">Microsoft</a> and <a href="https://policies.google.com/privacy">Google</a>. Mods and servers may make additional connections independently of the launcher.</p>
+<h2 id="3-peer-to-peer-chat">3. Peer-to-peer chat</h2>
+<p>Chat uses the active launcher account’s display name and a locally stored chat identity. A name alone does not verify a player’s real identity or Minecraft account ownership.</p>
+<ul>
+<li><strong>Pairing.</strong> Invite and answer codes contain connection details that can reveal network addresses. Exchange them privately with people you trust. Connected peers may see your IP address.</li>
+<li><strong>Connection discovery.</strong> The public STUN option is enabled by default. During pairing, Google’s STUN service can receive your IP address and port to help establish a direct connection. You can uncheck the option before creating or accepting an invite. Some connections may then fail.</li>
+<li><strong>Public messages.</strong> Connected peers may forward them to other peers. Treat a public channel as visible beyond your immediate friends.</li>
+<li><strong>Private messages.</strong> These are addressed to the selected peer. A pending message may be sent when you reconnect. Recipients can keep, copy or share messages. Removing your local copy cannot erase theirs.</li>
+</ul>
+<p>The client uses direct peer connections rather than a central CRYON chat archive. Chat history is stored per account in the launcher’s embedded browser storage. It holds up to 600 message records per account. At capacity, the client removes an older non-pending record to make space. If all records are pending, new messages cannot be queued until space becomes available.</p>
+<h2 id="4-retention-and-removal">4. Retention and removal</h2>
+<p>Local files may remain until you remove them, clear the relevant storage or replace them. Closing or uninstalling the launcher may leave files behind.</p>
+<ol type="1">
+<li>Use the launcher’s account and profile controls to manage saved information. Clearing a profile’s mods can leave its profile, worlds and settings intact.</li>
+<li>Before removing files manually, close Minecraft and the launcher. Back up any worlds or settings you want to keep. The default Windows launcher data folder is <code>%APPDATA%\Cryon-Tauri-Preview</code>. Game folders, custom directories and backups can be elsewhere.</li>
+<li>Chat data is separate from ordinary profile files. Clearing the launcher’s embedded browser storage can remove messages and identity keys and may require pairing again. Contact us for help identifying the correct storage before deleting it.</li>
+</ol>
+<p>If you contact support, the operator receives your contact details, message and any files you choose to send. We use them to respond, diagnose the issue and handle complaints. We retain support records only as long as reasonably needed for those purposes or a legal obligation. Public GitHub issues can be read and copied by others. Remove private details from screenshots and logs before sharing them.</p>
+<h2 id="5-your-choices-children-and-privacy-requests">5. Your choices, children and privacy requests</h2>
+<p>You can decline chat pairing, disable public STUN, skip optional downloads and avoid third-party servers or tunnels. Protect access to your Windows account, especially on a shared PC.</p>
+<p>Children and teenagers should review these features with a parent or guardian. Where applicable law requires parental permission, it must be obtained before use. A parent or guardian can contact us about a child’s information. Never share a home address, school, password or private pairing code in public chat.</p>
+<p>A contact email for access, correction, deletion, withdrawal of consent where applicable, or a privacy complaint is coming soon. Tell us which feature and information you mean. We may need to verify your identity before acting. We can help with information under our control and explain how to manage local copies. For another provider’s records, contact that provider directly. You may also have the right to raise a concern with the relevant authority under local law.</p>
+<h2 id="6-changes">6. Changes</h2>
+<p>We will post revisions in the <a href="https://github.com/Anirbanyt007/CRYON">project repository</a> with an updated effective date and provide any further notice or choices required by law.</p>
+
+<div class="end"><a href="#top">↑ Back to top</a><a href="../terms/index.html">Terms of Service →</a></div>
+</article>
+<aside aria-label="On this page"><b>On this page</b><a href="#1-what-stays-on-your-pc">1. What stays on your PC</a><a href="#2-when-the-client-goes-online">2. When the client goes online</a><a href="#3-peer-to-peer-chat">3. Peer-to-peer chat</a><a href="#4-retention-and-removal">4. Retention and removal</a><a href="#5-your-choices-children-and-privacy-requests">5. Your choices, children and privacy requests</a><a href="#6-changes">6. Changes</a><a href="#top">↑ Back to top</a></aside>
+</main>
+<footer><div class="wrap">
+<div class="bar"><a class="brand" href="../../index.html"><img width="36" height="36" src="../assets/cryon-logo.png" alt="">CRYON CLIENT</a><nav aria-label="Footer"><a href="../../index.html">Home</a><a href="../privacy/index.html" aria-current="page">Privacy Policy</a><a href="../terms/index.html">Terms of Service</a></nav></div>
+<div class="credits"><span>© 2026 Cryon Client. All rights reserved.</span><span>Not affiliated with Mojang or Microsoft.</span></div>
+</div></footer>
+</body></html>
